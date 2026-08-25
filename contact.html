@@ -7,9 +7,12 @@
     <meta name="description" content="Contactez Prestige Charter pour toute demande d'information ou de réservation. Base : Saint-Jean-Cap-Ferrat, Côte d'Azur.">
     <meta property="og:title" content="Contact — Prestige Charter">
     <meta property="og:description" content="Contactez-nous pour votre charter privé sur la Côte d'Azur.">
-    <meta property="og:image" content="images/coast-aerial-2.jpg">
+    <meta property="og:image" content="https://prestigecharter.fr/images/coast-aerial-2.webp">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.prestigecharter.fr/contact.html">
+    <meta property="og:url" content="https://prestigecharter.fr/contact.html">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Prestige Charter">
+    <link rel="canonical" href="https://prestigecharter.fr/contact.html">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚓</text></svg>">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
@@ -130,6 +133,7 @@
 
                     <!-- COLONNE GAUCHE — Infos -->
                     <div class="contact-info reveal">
+                        <h2 class="sr-only" data-fr="Nos coordonnées" data-en="Our contact details">Nos coordonnées</h2>
 
                         <!-- Photo -->
                         <!-- MODIF: contact-capferrat.png — vue aérienne IA port SJCF, yachts turquoise, villas pins -->
@@ -350,7 +354,7 @@
                     <p class="footer-desc" data-fr="L'excellence nautique sur la Côte d'Azur. Trois générations de passion maritime." data-en="Nautical excellence on the French Riviera. Three generations of maritime passion.">L'excellence nautique sur la Côte d'Azur. Trois générations de passion maritime.</p>
                 </div>
                 <div class="footer-col">
-                    <h4 data-fr="Navigation" data-en="Navigation">Navigation</h4>
+                    <h3 data-fr="Navigation" data-en="Navigation">Navigation</h3>
                     <ul>
                         <li><a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a></li>
                         <li><a href="yacht.html" data-fr="Le Yacht" data-en="The Yacht">Le Yacht</a></li>
@@ -359,7 +363,7 @@
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h4 data-fr="Réserver" data-en="Book">Réserver</h4>
+                    <h3 data-fr="Réserver" data-en="Book">Réserver</h3>
                     <ul>
                         <li><a href="tarifs.html" data-fr="Tarifs" data-en="Pricing">Tarifs</a></li>
                         <li><a href="reservation.html" data-fr="Réservation" data-en="Booking">Réservation</a></li>
@@ -368,7 +372,7 @@
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h4 data-fr="Contact" data-en="Contact">Contact</h4>
+                    <h3 data-fr="Contact" data-en="Contact">Contact</h3>
                     <ul>
                         <li><a href="tel:+33652192414">06 52 19 24 14</a></li>
                         <li><a href="mailto:prestigecharter06@gmail.com">prestigecharter06@gmail.com</a></li>
@@ -427,14 +431,18 @@
         text-align: center;
         position: relative;
         background: var(--dark);
-      .contact-hero h1 {
+    }
+
+    .contact-hero h1 {
         font-family: var(--font-serif);
         font-size: var(--text-5xl);
         font-weight: 400;
         color: var(--white);
         line-height: 1.1;
         margin-bottom: 1.5rem;
-    }em {
+    }
+
+    .contact-hero h1 em {
         color: var(--gold);
         font-style: italic;
     }
@@ -725,5 +733,3 @@
 
 </body>
 </html>
-
-
