@@ -417,19 +417,6 @@ a.logo:hover .logo-anchor{
   margin-top:.25rem;
 }
 
-/* Badge [À VALIDER] */
-.a-valider{
-  display:inline-block;
-  font-size:.62rem;font-weight:600;
-  letter-spacing:.08em;text-transform:uppercase;
-  color:rgba(201,168,76,.55);
-  border:1px solid rgba(201,168,76,.25);
-  border-radius:3px;
-  padding:1px 5px;
-  margin-left:4px;
-  vertical-align:middle;
-  white-space:nowrap;
-}
 a.logo{
   display:inline-flex;align-items:center;gap:14px;
   text-decoration:none;flex-shrink:0;
@@ -2047,6 +2034,9 @@ textarea.form-control{
   letter-spacing:.18em;text-transform:uppercase;
   color:var(--gold);margin-bottom:18px;
 }
+.footer h3{
+  font-size:var(--text-2xl);
+}
 .footer-nav{display:grid;gap:10px}
 .footer-nav a{
   font-size:var(--text-sm);color:var(--gray-soft);
@@ -2356,6 +2346,7 @@ textarea.form-control{
   a{text-decoration:underline}
   img{max-width:100% !important;page-break-inside:avoid}
   h2,h3{page-break-after:avoid}
+}
 
 /* =========================================================
    31. SCROLL-TO-TOP & SCROLL-PROGRESS (global)
